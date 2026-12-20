@@ -1,0 +1,17 @@
+# day-01-c3-v1
+
+solution := "./out/day-01-c3-v1"
+toolkit := env("AOC_TOOLKIT", "../../toolkit")
+
+build:
+    c3c build -q
+
+run part: build
+    ./out/day-01-c3-v1 {{part}}
+
+test:
+    c3c test -q
+
+# In-process timing of both parts (+ hyperfine wall time if installed) -> bench.json
+bench *args: build
+    uv run --quiet --frozen --no-dev --project "{{toolkit}}" aoc-toolkit bench --name day-01-c3-v1 {{args}} -- {{solution}}
