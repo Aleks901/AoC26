@@ -1,7 +1,9 @@
 ## Python Day 1
 | Part | Min | Median | Mean ± σ | p99 | Iterations | Peak RSS Δ | Wall (hyperfine) |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 16.0 ms | 16.4 ms | 16.6 ms ± 816 µs | 21.2 ms | 55 | 8.00 KiB | 143 ms ± 20.0 ms |
+| 1 | 9.87 ms | 10.0 ms | 10.0 ms ± 66.1 µs | 10.2 ms | 90 | 0 B | 72.4 ms ± 2.56 ms |
+| 2 | 9.74 ms | 9.99 ms | 10.0 ms ± 130 µs | 10.3 ms | 90 | 8.00 KiB | 68.3 ms ± 2.74 ms |
+
 
 ## C3 Day 1
 | Part | Min | Median | Mean ± σ | p99 | Iterations | Peak RSS Δ | Wall (hyperfine) |
